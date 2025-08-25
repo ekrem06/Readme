@@ -1,0 +1,2 @@
+# Readme
+Madenci istiyorum 
